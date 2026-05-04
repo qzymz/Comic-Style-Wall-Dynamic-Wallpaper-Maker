@@ -1,0 +1,31 @@
+{
+  "file": "index.html",
+  "preview": "preview.jpg",
+  "general": {
+    "properties": {
+      "title": {
+        "text": "漫画风动态壁纸"
+      }
+    }
+  },
+  "properties": {
+    "scrollSpeed": {
+      "text": "滚动速度（秒/圈）",
+      "type": "slider",
+      "value": 20,
+      "min": 5,
+      "max": 60,
+      "step": 1,
+      "order": 1
+    },
+    "characterScale": {
+      "text": "角色缩放",
+      "type": "slider",
+      "value": 1,
+      "min": 0.5,
+      "max": 1.5,
+      "step": 0.05,
+      "order": 2
+    }
+  }
+}
